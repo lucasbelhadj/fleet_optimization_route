@@ -122,7 +122,9 @@ pip install -r requirements.txt
 
 ### 1. Run Convex Optimization
 
-Solves the Multi-Commodity Flow problem and outputs optimal hub buffer allocations ($b_v^*\text{) and route flow loads (}x_uv^*$):
+Solves the Multi-Commodity Flow problem and outputs optimal :
+* hub buffer allocations ($b_v^*$)
+* route flow loads($x_uv^*$)
 
 ```bash
 python src/network_optimizer.py
